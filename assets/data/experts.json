@@ -1,0 +1,35 @@
+[
+  {
+    "id": "exp-1",
+    "fullName": "Chuyên gia Chiến lược Thương hiệu (Mẫu giới thiệu)",
+    "slug": "chuyen-gia-chien-luoc-thuong-hieu",
+    "avatar": "assets/images/expert-consultant.jpg",
+    "position": "Cố vấn Chiến lược & Định vị Thương hiệu",
+    "expertise": "Chiến lược & Định vị thương hiệu",
+    "biography": "Đồng hành cùng các doanh nghiệp nhỏ và vừa, hợp tác xã và chủ thể OCOP trong việc xây dựng định vị khác biệt, cấu trúc danh mục sản phẩm và kể câu chuyện thương hiệu gắn với giá trị bản địa.",
+    "experience": "Hơn 12 năm tư vấn tái cấu trúc thương hiệu cho doanh nghiệp sản xuất nông sản, thực phẩm và hàng tiêu dùng Việt Nam.",
+    "courseSlugs": ["nen-tang-thuong-hieu", "gia-tri-san-pham"]
+  },
+  {
+    "id": "exp-2",
+    "fullName": "Chuyên gia Bao bì & Truyền thông Sản phẩm (Mẫu giới thiệu)",
+    "slug": "chuyen-gia-bao-bi-truyen-thong",
+    "avatar": "assets/images/expert-packaging-pr.jpg",
+    "position": "Cố vấn Thiết kế Bao bì & Nội dung PR",
+    "expertise": "Bao bì, Nội dung & PR",
+    "biography": "Chuyên sâu về chuẩn hóa hồ sơ sản phẩm, thiết kế bao bì nâng cao giá trị cảm nhận và hoạch định truyền thông đa kênh phù hợp ngân sách doanh nghiệp vừa và nhỏ.",
+    "experience": "Trực tiếp hướng dẫn nhiều cơ sở sản xuất địa phương chuẩn hóa bao bì, nhãn mác và hồ sơ sản phẩm đưa vào hệ thống phân phối hiện đại.",
+    "courseSlugs": ["gia-tri-san-pham"]
+  },
+  {
+    "id": "exp-3",
+    "fullName": "Chuyên gia Kinh doanh Số & Phân phối (Mẫu giới thiệu)",
+    "slug": "chuyen-gia-kinh-doanh-so-phan-phoi",
+    "avatar": "assets/images/expert-digital-commerce.jpg",
+    "position": "Cố vấn Thương mại Điện tử, AI & Mở rộng Thị trường",
+    "expertise": "Kinh doanh số, AI & Phân phối",
+    "biography": "Tư vấn vận hành gian hàng đa kênh trên Nocal Mall, quản trị cộng đồng khách hàng, ứng dụng AI tối ưu vận hành nội dung và xây dựng chính sách làm việc với nhà phân phối.",
+    "experience": "Nhiều năm triển khai hệ thống bán hàng đa kênh và mở rộng mạng lưới phân phối cho các thương hiệu sản phẩm Việt.",
+    "courseSlugs": ["kinh-doanh-so", "mo-rong-thi-truong"]
+  }
+]

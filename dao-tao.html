@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chương trình đào tạo | Cất Cánh Thương Hiệu 2027 – Nocal</title>
+  <meta name="description" content="Tổng quan 04 khóa đào tạo theo quý và 08 chủ đề thực tiễn của Chương trình Cất Cánh Thương Hiệu 2027 – Nocal." />
+  <link rel="icon" href="assets/images/logo-nocal.png" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <a href="#main-content" class="sr-only skip-link">Chuyển đến nội dung chính</a>
+    <div id="site-header"></div>
+
+    <main id="main-content">
+      <!-- Section 1: Hero đào tạo -->
+      <section class="hero-subpage">
+        <div class="container">
+          <nav aria-label="Breadcrumb" class="breadcrumb">
+            <a href="index.html">Trang chủ</a><span>›</span><span class="breadcrumb-current">Đào tạo</span>
+          </nav>
+          <span class="pill-label">Kế hoạch đào tạo năm 2027</span>
+          <h1 class="section-title-editorial" style="font-size:clamp(1.85rem,3.4vw,2.75rem);">04 Khóa Đào Tạo – <span class="accent-blue">08 Chủ Đề Thực Chiến</span></h1>
+          <p class="lead" style="max-width:740px;">
+            Lộ trình xuyên suốt 4 quý năm 2027 (16 buổi đào tạo và 16 buổi coaching nhóm), giúp doanh nghiệp đi từ nền tảng thương hiệu đến chuẩn hóa sản phẩm, kinh doanh số và mở rộng phân phối.
+          </p>
+        </div>
+      </section>
+
+      <!-- Section 2: Bộ lọc & Danh sách 04 khóa học -->
+      <section class="section bg-white">
+        <div class="container">
+          <form id="course-filter-form" class="filter-bar cols-4">
+            <div class="field">
+              <label for="course-search" class="field-label text-xs" style="color:#1255a6;text-transform:uppercase;">Tìm kiếm khóa học</label>
+              <input id="course-search" type="text" class="input" placeholder="Tên khóa, đầu ra..." />
+            </div>
+            <div class="field">
+              <label for="quarter-filter" class="field-label text-xs" style="color:#1255a6;text-transform:uppercase;">Theo quý</label>
+              <select id="quarter-filter" class="select">
+                <option value="">Tất cả các quý</option>
+                <option value="1">Quý I (01–03/2027)</option>
+                <option value="2">Quý II (04–06/2027)</option>
+                <option value="3">Quý III (07–09/2027)</option>
+                <option value="4">Quý IV (10–12/2027)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="status-filter" class="field-label text-xs" style="color:#1255a6;text-transform:uppercase;">Trạng thái tuyển sinh</label>
+              <select id="status-filter" class="select">
+                <option value="">Tất cả trạng thái</option>
+                <option value="RECRUITING">Đang tuyển</option>
+                <option value="UPCOMING">Sắp mở</option>
+                <option value="CLOSED">Đã đóng</option>
+                <option value="COMPLETED">Đã hoàn thành</option>
+              </select>
+            </div>
+            <div style="display:flex;align-items:flex-end;gap:8px;">
+              <button type="submit" class="btn btn-primary" style="flex:1;">Lọc khóa học</button>
+              <button type="button" id="course-filter-reset" class="btn btn-outline btn-sm" style="min-height:44px;">Đặt lại</button>
+            </div>
+          </form>
+
+          <div id="courses-list-grid" class="grid grid-2"></div>
+        </div>
+      </section>
+
+      <!-- Section 3: Chi tiết 08 chủ đề -->
+      <section class="section bg-light">
+        <div class="container">
+          <p class="eyebrow">Khung chuyên môn</p>
+          <h2 class="h2-section">Chi tiết 08 chủ đề đào tạo năm 2027</h2>
+          <p class="text-muted" style="margin-bottom:32px;">Mỗi chủ đề được triển khai qua 02 buổi đào tạo ứng dụng và 02 buổi coaching thực hành theo nhóm doanh nghiệp.</p>
+          <div id="topics-list-grid" class="grid grid-2"></div>
+        </div>
+      </section>
+
+      <!-- Section 4: Mô hình 13 tuần & Đầu ra -->
+      <section class="section bg-white">
+        <div class="container">
+          <div class="grid grid-2">
+            <div class="card card-pad">
+              <div>
+                <div class="icon-box">📚</div>
+                <h2 class="h3-card" style="font-size:22px;">Mô hình đào tạo và coaching 13 tuần</h2>
+                <p class="text-muted">Lộ trình một khóa triển khai dự kiến trong 13 tuần: tiếp cận & tuyển sinh (tuần 1–2), xác nhận & khảo sát đầu vào (tuần 3), đào tạo & coaching chủ đề 1 (tuần 4–7), đào tạo & coaching chủ đề 2 (tuần 8–11), hoàn thiện kế hoạch (tuần 12) và đánh giá tổng kết (tuần 13).</p>
+              </div>
+            </div>
+            <div class="card-blue">
+              <div class="icon-box" style="background:#1255a6;color:#fff;">✓</div>
+              <h2 class="h3-card" style="font-size:22px;">Đầu ra thực tế của 04 khóa</h2>
+              <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px;font-size:15px;">
+                <li>• Khóa I: Hồ sơ thương hiệu & kế hoạch phát triển 90 ngày.</li>
+                <li>• Khóa II: Hồ sơ sản phẩm, kế hoạch PR, quảng cáo & phân phối.</li>
+                <li>• Khóa III: Kế hoạch vận hành thương hiệu số, nội dung số & kênh bán.</li>
+                <li>• Khóa IV: Kế hoạch tổng thể, ngân sách & tăng trưởng năm 2028.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 5: FAQ -->
+      <section class="section bg-light">
+        <div class="container" style="max-width:860px;">
+          <div style="text-align:center;margin-bottom:32px;">
+            <p class="eyebrow">Giải đáp</p>
+            <h2 class="h2-section">Câu hỏi thường gặp về đào tạo</h2>
+          </div>
+          <div class="accordion-list">
+            <div class="accordion-item is-open">
+              <button type="button" class="accordion-btn" aria-expanded="true">
+                <span class="h3-card" style="margin:0;font-size:16px;">Doanh nghiệp có bắt buộc học Khóa I mới được tham gia các khóa sau không?</span>
+                <span class="accordion-chevron">▾</span>
+              </button>
+              <div class="accordion-body">Không. Mỗi quý trong năm 2027 là một khóa đào tạo độc lập với đầu ra riêng biệt. Doanh nghiệp có thể đăng ký trực tiếp khóa học phù hợp nhất với nhu cầu và thời điểm của đơn vị.</div>
+            </div>
+            <div class="accordion-item">
+              <button type="button" class="accordion-btn" aria-expanded="false">
+                <span class="h3-card" style="margin:0;font-size:16px;">Cơ cấu một khóa đào tạo gồm những buổi nào?</span>
+                <span class="accordion-chevron">▾</span>
+              </button>
+              <div class="accordion-body">Mỗi khóa gồm 02 chủ đề. Mỗi chủ đề bao gồm 02 buổi đào tạo chuyên môn và 02 buổi coaching nhóm (tổng 04 buổi đào tạo và 04 buổi coaching trong một khóa). Thời lượng dự kiến 180 phút/buổi.</div>
+            </div>
+            <div class="accordion-item">
+              <button type="button" class="accordion-btn" aria-expanded="false">
+                <span class="h3-card" style="margin:0;font-size:16px;">Lịch khai giảng, địa điểm và mức phí tham gia được công bố khi nào?</span>
+                <span class="accordion-chevron">▾</span>
+              </button>
+              <div class="accordion-body">Ngày khai giảng cụ thể, địa điểm tổ chức và học phí (nếu áp dụng) chỉ được công bố chính thức trên trang chi tiết từng khóa sau khi Ban Lãnh đạo Nocal phê duyệt trước mỗi kỳ tuyển sinh.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 6: CTA -->
+      <section class="cta-banner">
+        <div class="container">
+          <div class="cta-banner-inner">
+            <div>
+              <h2 style="font-size:30px;font-weight:800;margin-bottom:8px;">Đăng ký tham gia khóa đào tạo phù hợp</h2>
+              <p style="color:#dbeafe;margin:0;">Nocal sẽ liên hệ tư vấn lộ trình và khảo sát đầu vào cho doanh nghiệp của bạn.</p>
+            </div>
+            <div class="flex-wrap-gap">
+              <a href="dang-ky.html" class="btn btn-white btn-lg">Đăng ký tham gia →</a>
+              <a href="lien-he.html" class="btn btn-ghost-white btn-lg">Nhận tư vấn</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+  </div>
+  <script src="assets/js/data-store.js"></script>
+  <script src="assets/js/data-loader.js"></script>
+  <script src="assets/js/layout.js"></script>
+  <script src="assets/js/pages.js"></script>
+</body>
+</html>

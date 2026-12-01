@@ -1,0 +1,44 @@
+[
+  {
+    "id": "ent-1",
+    "name": "Hợp tác xã Trà Shan Tuyết Bản Mộc (Dữ liệu mẫu)",
+    "slug": "htx-tra-shan-tuyet-ban-moc",
+    "businessType": "Hợp tác xã (HTX)",
+    "industry": "Trà, Cà phê & Đồ uống",
+    "province": "Tỉnh Thái Nguyên",
+    "ward": "Xã Tân Cương",
+    "description": "Đơn vị liên kết vùng nguyên liệu chè truyền thống, chuẩn hóa quy trình sao chế và xây dựng dòng trà đặc sản đóng hộp quà tặng.",
+    "story": "Khởi nguồn từ các hộ trồng chè lâu năm tại vùng nguyên liệu địa phương, HTX hướng đến chuẩn hóa câu chuyện nguồn gốc, nâng cấp bao bì giữ hương và mở rộng kênh bán hàng số trong năm 2027.",
+    "resultsEvidence": "Đang chuẩn hóa hồ sơ sản phẩm và bộ nhận diện bao bì theo định hướng chương trình năm 2027.",
+    "coverImage": "assets/images/enterprise-tea-coop.jpg",
+    "courseSlug": "nen-tang-thuong-hieu"
+  },
+  {
+    "id": "ent-2",
+    "name": "Xưởng Gốm & Thủ công Mỹ nghệ Làng Việt (Dữ liệu mẫu)",
+    "slug": "xuong-gom-thu-cong-my-nghe-lang-viet",
+    "businessType": "Cơ sở sản xuất",
+    "industry": "Thủ công mỹ nghệ & Làng nghề",
+    "province": "Thành phố Hà Nội",
+    "ward": "Xã Bát Tràng",
+    "description": "Cơ sở sản xuất gốm gia dụng và sản phẩm trang trí kết hợp mây tre đan, gìn giữ kỹ thuật thủ công truyền thống kết hợp kiểu dáng đương đại.",
+    "story": "Từ xưởng nghề gia đình, đơn vị mong muốn chuẩn hóa bộ ảnh tư liệu làng nghề, xây dựng hồ sơ năng lực chào hàng cho khách hàng doanh nghiệp và kênh bán trực tuyến.",
+    "resultsEvidence": "Tham gia kết nối tư liệu sản phẩm địa phương và định hướng truyền thông câu chuyện làng nghề.",
+    "coverImage": "assets/images/artisan-workshop.jpg",
+    "courseSlug": "gia-tri-san-pham"
+  },
+  {
+    "id": "ent-3",
+    "name": "Công ty Nông sản Cao Nguyên Xanh (Dữ liệu mẫu)",
+    "slug": "cong-ty-nong-san-cao-nguyen-xanh",
+    "businessType": "Doanh nghiệp",
+    "industry": "Nông sản & Thực phẩm chế biến",
+    "province": "Tỉnh Lâm Đồng",
+    "ward": "Phường Xuân Hương - Đà Lạt",
+    "description": "Doanh nghiệp chế biến cà phê rang xay đặc sản và mật ong rừng tự nhiên, tập trung minh bạch nguồn gốc nông trại và quy cách đóng gói.",
+    "story": "Với lợi thế nguyên liệu từ vùng cao nguyên, doanh nghiệp chú trọng ứng dụng công nghệ số trong quản trị cộng đồng khách hàng và mở rộng hệ thống phân phối toàn quốc.",
+    "resultsEvidence": "Xây dựng kế hoạch phát triển kênh bán đa nền tảng và chuẩn bị tham gia gian hàng trên Nocal Mall.",
+    "coverImage": "assets/images/coffee-tea-craft.jpg",
+    "courseSlug": "kinh-doanh-so"
+  }
+]

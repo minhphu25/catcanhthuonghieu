@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chi tiết khóa học | Cất Cánh Thương Hiệu 2027 – Nocal</title>
+  <meta name="description" content="Chi tiết mục tiêu, đối tượng, 02 chủ đề, 08 buổi đào tạo coaching và đầu ra khóa học thuộc Chương trình Cất Cánh Thương Hiệu 2027." />
+  <link rel="icon" href="assets/images/logo-nocal.png" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <a href="#main-content" class="sr-only skip-link">Chuyển đến nội dung chính</a>
+    <div id="site-header"></div>
+
+    <main id="main-content">
+      <!-- Section 1: Hero khóa học -->
+      <section id="course-detail-hero" class="section-sm bg-light border-b" style="padding:52px 0;">
+        <div class="container">
+          <nav aria-label="Breadcrumb" class="breadcrumb">
+            <a href="index.html">Trang chủ</a><span>›</span><a href="dao-tao.html">Đào tạo</a><span>›</span><span id="cd-breadcrumb" class="breadcrumb-current">Khóa học</span>
+          </nav>
+          <div class="split-hero">
+            <div>
+              <div class="flex-wrap-gap" style="margin-bottom:14px;">
+                <span id="cd-quarter" class="badge" style="background:#fff;border-color:#dbeafe;color:#1255a6;">Quý</span>
+                <span id="cd-status-badge" class="badge badge-blue">Trạng thái</span>
+              </div>
+              <h1 id="cd-title" class="h1-page">Khóa đào tạo</h1>
+              <p id="cd-desc" class="lead" style="margin-bottom:12px;"></p>
+              <p class="text-sm text-muted" style="margin-bottom:24px;">Mỗi quý là một khóa độc lập — không yêu cầu phải học khóa quý trước.</p>
+              <div class="flex-wrap-gap">
+                <a id="cd-cta-primary" href="dang-ky.html" class="btn btn-primary btn-lg">Đăng ký khóa học này →</a>
+                <a href="quyen-loi.html" class="btn btn-outline btn-lg">Xem quyền lợi doanh nghiệp</a>
+              </div>
+            </div>
+            <div class="card card-pad" style="border-color:#dbeafe;">
+              <h2 class="h3-card" style="font-size:17px;margin-bottom:14px;">Thông tin khung khóa học</h2>
+              <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px;font-size:14px;color:#4b5563;">
+                <li>📅 <strong>Giai đoạn dự kiến:</strong> <span id="cd-period"></span></li>
+                <li>⏱️ <strong>Cấu trúc:</strong> 02 chủ đề • 04 buổi đào tạo • 04 buổi coaching</li>
+                <li>👥 <strong>Quy mô dự kiến:</strong> 15–25 doanh nghiệp/khóa</li>
+                <li>📍 <strong>Địa điểm & Học phí:</strong> <span id="cd-location-summary"></span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: Mục tiêu & Đối tượng -->
+      <section class="section bg-white">
+        <div class="container">
+          <div class="grid grid-2">
+            <div class="card card-pad">
+              <h2 class="h3-card" style="color:#1255a6;">🎯 Mục tiêu khóa học</h2>
+              <p id="cd-objectives" class="text-muted"></p>
+            </div>
+            <div class="card-blue">
+              <h2 class="h3-card" style="color:#1255a6;">👥 Đối tượng phù hợp</h2>
+              <p id="cd-audience" class="text-muted"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: 02 Chủ đề & 08 Buổi -->
+      <section class="section bg-light">
+        <div class="container">
+          <p class="eyebrow">Nội dung đào tạo & coaching</p>
+          <h2 class="h2-section">02 Chủ đề & 08 Buổi thực hành</h2>
+          <p class="text-muted" style="margin-bottom:28px;">Mỗi chủ đề kết hợp đào tạo chuyên môn và coaching nhóm trực tiếp trên sản phẩm thực tế của doanh nghiệp.</p>
+          <div id="cd-topics-accordion" class="accordion-list"></div>
+        </div>
+      </section>
+
+      <!-- Section 4: Đầu ra & Lịch học -->
+      <section class="section bg-white">
+        <div class="container">
+          <div class="grid grid-2">
+            <div class="card-blue">
+              <h2 class="h3-card" style="color:#1255a6;">✓ Sản phẩm đầu ra dự kiến</h2>
+              <p id="cd-output" style="font-weight:600;color:#222;"></p>
+            </div>
+            <div class="card card-pad">
+              <h2 class="h3-card" style="color:#1255a6;">ℹ️ Lịch học, địa điểm & học phí</h2>
+              <div id="cd-schedule-box"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 5: Chuyên gia phụ trách -->
+      <section id="cd-experts-section" class="section bg-light" style="display:none;">
+        <div class="container">
+          <h2 class="h2-section" style="margin-bottom:28px;">Chuyên gia phụ trách khóa học</h2>
+          <div id="cd-experts-grid" class="grid grid-3"></div>
+        </div>
+      </section>
+
+      <!-- Section 6: Quyền lợi đi kèm -->
+      <section class="section bg-white border-t">
+        <div class="container">
+          <div class="flex-between">
+            <div>
+              <h2 class="h2-section">Quyền lợi đi kèm khóa học</h2>
+              <p class="text-muted">Tham khảo các nhóm quyền lợi hỗ trợ trước, trong và sau khóa.</p>
+            </div>
+            <a href="quyen-loi.html" style="font-size:14px;font-weight:600;color:#1255a6;">Xem toàn bộ 7 nhóm quyền lợi →</a>
+          </div>
+          <div id="cd-benefits-grid" class="grid grid-2"></div>
+        </div>
+      </section>
+
+      <!-- Section 7: FAQ khóa học -->
+      <section class="section bg-light">
+        <div class="container" style="max-width:860px;">
+          <h2 class="h2-section" style="margin-bottom:24px;">Câu hỏi thường gặp về khóa học</h2>
+          <div id="cd-faq-accordion" class="accordion-list"></div>
+        </div>
+      </section>
+
+      <!-- Section 8: CTA -->
+      <section class="cta-banner">
+        <div class="container">
+          <div class="cta-banner-inner">
+            <div>
+              <h2 style="font-size:30px;font-weight:800;margin-bottom:8px;">Đăng ký tham gia khóa học này</h2>
+              <p style="color:#dbeafe;margin:0;">Gửi thông tin doanh nghiệp và sản phẩm chủ lực để Nocal tiếp nhận tư vấn và khảo sát đầu vào.</p>
+            </div>
+            <div class="flex-wrap-gap">
+              <a href="dang-ky.html" class="btn btn-white btn-lg">Đăng ký tham gia →</a>
+              <a href="lien-he.html" class="btn btn-ghost-white btn-lg">Nhận tư vấn</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+  </div>
+  <script src="assets/js/data-store.js"></script>
+  <script src="assets/js/data-loader.js"></script>
+  <script src="assets/js/layout.js"></script>
+  <script src="assets/js/pages.js"></script>
+</body>
+</html>

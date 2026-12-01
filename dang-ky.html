@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Đăng ký tham gia | Cất Cánh Thương Hiệu 2027 – Nocal</title>
+  <meta name="description" content="Gửi hồ sơ đăng ký tham gia hoặc nhận tư vấn lộ trình Chương trình Cất Cánh Thương Hiệu 2027 – Nocal." />
+  <link rel="icon" href="assets/images/logo-nocal.png" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <a href="#main-content" class="sr-only skip-link">Chuyển đến nội dung chính</a>
+    <div id="site-header"></div>
+
+    <main id="main-content">
+      <!-- Section 1: Hero Đăng ký -->
+      <section class="hero-subpage">
+        <div class="container">
+          <nav aria-label="Breadcrumb" class="breadcrumb"><a href="index.html">Trang chủ</a><span>›</span><span class="breadcrumb-current">Đăng ký tham gia</span></nav>
+          <span class="pill-label">Tuyển sinh chương trình 2027</span>
+          <h1 class="section-title-editorial" style="font-size:clamp(1.85rem,3.4vw,2.75rem);">Đăng Ký Tham Gia / <span class="accent-blue">Nhận Tư Vấn</span></h1>
+          <p class="lead" style="max-width:740px;">Dành cho Doanh nghiệp, Hợp tác xã, Hộ kinh doanh, Cơ sở sản xuất và Chủ thể OCOP. Điền thông tin bên dưới để Nocal tiếp nhận và liên hệ tư vấn.</p>
+        </div>
+      </section>
+
+      <!-- Section 2: Biểu mẫu & Quy trình tiếp nhận -->
+      <section class="section bg-white">
+        <div class="container">
+          <div class="split-form">
+            <div>
+              <div id="enrollment-success-wrap" class="alert alert-success" style="display:none;padding:28px;border-radius:16px;">
+                <div>
+                  <p style="font-size:12px;font-weight:700;text-transform:uppercase;color:#047857;margin-bottom:6px;">✓ Tiếp nhận hồ sơ thành công</p>
+                  <h2 class="h2-section" style="font-size:24px;">Mã hồ sơ của bạn: <span id="generated-app-code" style="font-family:monospace;color:#1255a6;"></span></h2>
+                  <p style="font-size:16px;color:#222;margin-bottom:14px;">
+                    Nocal đã tiếp nhận thông tin đăng ký của doanh nghiệp. Bộ phận phụ trách sẽ liên hệ để tư vấn và xác nhận thông tin khóa học.
+                  </p>
+                  <div class="alert alert-warning" style="margin-bottom:18px;">
+                    <div><strong>Lưu ý:</strong> Việc gửi biểu mẫu xác nhận Nocal đã tiếp nhận yêu cầu tư vấn và khảo sát đầu vào, chưa đồng nghĩa doanh nghiệp đã được xác nhận chính thức vào khóa học.</div>
+                  </div>
+                  <div class="flex-wrap-gap">
+                    <a href="dao-tao.html" class="btn btn-primary">Xem chương trình đào tạo</a>
+                    <button type="button" id="btn-new-enrollment" class="btn btn-outline">Gửi hồ sơ khác</button>
+                  </div>
+                </div>
+              </div>
+
+              <div id="enrollment-form-wrap">
+                <form id="enrollment-form" novalidate class="form-card">
+                  <div id="form-error-alert" class="alert alert-error" style="display:none;margin-bottom:20px;"></div>
+                  <input type="text" id="websiteConfirm" name="websiteConfirm" style="display:none;" tabindex="-1" autocomplete="off" />
+
+                  <fieldset style="border:none;padding:0;margin:0 0 28px;">
+                    <legend class="form-legend">1. Thông tin doanh nghiệp / cơ sở sản xuất</legend>
+                    <div class="grid grid-2" style="gap:16px;">
+                      <div class="field" style="grid-column:1/-1;">
+                        <label for="enterpriseName" class="field-label">Tên doanh nghiệp / cơ sở sản xuất <span class="req">*</span></label>
+                        <input id="enterpriseName" type="text" class="input" placeholder="Ví dụ: Công ty TNHH Trà Thảo Mộc Việt / HTX Nông sản..." />
+                        <span id="enterpriseName-error" class="field-error"></span>
+                      </div>
+                      <div class="field">
+                        <label for="businessType" class="field-label">Loại hình <span class="req">*</span></label>
+                        <select id="businessType" class="select">
+                          <option value="">-- Chọn loại hình --</option>
+                          <option value="Doanh nghiệp">Doanh nghiệp</option>
+                          <option value="Hợp tác xã (HTX)">Hợp tác xã (HTX)</option>
+                          <option value="Hộ kinh doanh">Hộ kinh doanh</option>
+                          <option value="Cơ sở sản xuất">Cơ sở sản xuất</option>
+                          <option value="Chủ thể OCOP">Chủ thể OCOP</option>
+                          <option value="Khác">Khác</option>
+                        </select>
+                        <span id="businessType-error" class="field-error"></span>
+                      </div>
+                      <div class="field">
+                        <label for="industry" class="field-label">Ngành hàng <span class="req">*</span></label>
+                        <input id="industry" type="text" class="input" placeholder="Ví dụ: Nông sản, Trà, Thủ công..." />
+                        <span id="industry-error" class="field-error"></span>
+                      </div>
+                      <div class="field" style="grid-column:1/-1;">
+                        <label for="mainProduct" class="field-label">Sản phẩm chủ lực <span class="req">*</span></label>
+                        <input id="mainProduct" type="text" class="input" placeholder="Mô tả ngắn gọn 1–3 sản phẩm tiêu biểu của đơn vị" />
+                        <span id="mainProduct-error" class="field-error"></span>
+                      </div>
+                      <div class="field">
+                        <label for="province" class="field-label">Tỉnh / Thành phố <span class="req">*</span></label>
+                        <select id="province" class="select"><option value="">-- Chọn Tỉnh/Thành phố --</option></select>
+                        <span id="province-error" class="field-error"></span>
+                      </div>
+                      <div class="field">
+                        <label for="ward" class="field-label">Xã / Phường <span class="req">*</span></label>
+                        <input id="ward" type="text" class="input" placeholder="Nhập tên Xã / Phường" />
+                        <span id="ward-error" class="field-error"></span>
+                      </div>
+                      <div class="field" style="grid-column:1/-1;">
+                        <label for="website" class="field-label">Website / Gian hàng hiện có</label>
+                        <input id="website" type="text" class="input" placeholder="https://..." />
+                      </div>
+                    </div>
+                  </fieldset>
+
+                  <fieldset style="border:none;padding:0;margin:0 0 28px;">
+                    <legend class="form-legend">2. Thông tin người liên hệ</legend>
+                    <div class="grid grid-2" style="gap:16px;">
+                      <div class="field">
+                        <label for="contactName" class="field-label">Họ tên người liên hệ <span class="req">*</span></label>
+                        <input id="contactName" type="text" class="input" placeholder="Nhập họ và tên" />
+                        <span id="contactName-error" class="field-error"></span>
+                      </div>
+                      <div class="field">
+                        <label for="position" class="field-label">Chức vụ</label>
+                        <input id="position" type="text" class="input" placeholder="Ví dụ: Giám đốc / Chủ cơ sở" />
+                      </div>
+                      <div class="field">
+                        <label for="phone" class="field-label">Số điện thoại <span class="req">*</span></label>
+                        <input id="phone" type="tel" class="input" placeholder="Ví dụ: 0912345678" />
+                        <span id="phone-error" class="field-error"></span>
+                      </div>
+                      <div class="field">
+                        <label for="email" class="field-label">Email</label>
+                        <input id="email" type="email" class="input" placeholder="email@doanhnghiep.vn" />
+                        <span id="email-error" class="field-error"></span>
+                      </div>
+                    </div>
+                  </fieldset>
+
+                  <fieldset style="border:none;padding:0;margin:0 0 24px;">
+                    <legend class="form-legend">3. Khóa học quan tâm & nhu cầu hỗ trợ</legend>
+                    <div class="field" style="margin-bottom:16px;">
+                      <label for="courseSelect" class="field-label">Khóa đào tạo quan tâm <span class="req">*</span></label>
+                      <select id="courseSelect" class="select"><option value="">-- Chọn khóa học hoặc yêu cầu tư vấn --</option></select>
+                      <span id="courseSelect-error" class="field-error"></span>
+                    </div>
+                    <div style="margin-bottom:16px;">
+                      <p class="field-label" style="margin-bottom:8px;">Nhu cầu hỗ trợ (chọn nhiều mục)</p>
+                      <div class="grid grid-3" style="gap:10px;">
+                        <label class="check-tile"><input type="checkbox" name="supportNeeds" value="Thương hiệu" /><span>Thương hiệu</span></label>
+                        <label class="check-tile"><input type="checkbox" name="supportNeeds" value="Nội dung" /><span>Nội dung</span></label>
+                        <label class="check-tile"><input type="checkbox" name="supportNeeds" value="Quảng cáo" /><span>Quảng cáo</span></label>
+                        <label class="check-tile"><input type="checkbox" name="supportNeeds" value="Bán hàng" /><span>Bán hàng</span></label>
+                        <label class="check-tile"><input type="checkbox" name="supportNeeds" value="Công nghệ" /><span>Công nghệ</span></label>
+                        <label class="check-tile"><input type="checkbox" name="supportNeeds" value="Phân phối" /><span>Phân phối</span></label>
+                      </div>
+                    </div>
+                    <div class="field">
+                      <label for="note" class="field-label">Ghi chú thêm</label>
+                      <textarea id="note" class="textarea" placeholder="Chia sẻ thêm về mục tiêu hoặc câu hỏi cần Nocal tư vấn..."></textarea>
+                    </div>
+                  </fieldset>
+
+                  <div class="card-blue" style="margin-bottom:20px;display:flex;flex-direction:column;gap:10px;">
+                    <label style="display:flex;align-items:flex-start;gap:10px;font-size:14px;cursor:pointer;">
+                      <input id="privacyConsent" type="checkbox" style="margin-top:4px;" />
+                      <span>Tôi đồng ý cho phép Nocal tiếp nhận và xử lý thông tin đăng ký phục vụ mục đích tư vấn, khảo sát và điều phối chương trình theo <a href="chinh-sach-bao-mat.html" style="color:#1255a6;font-weight:600;text-decoration:underline;">Chính sách bảo mật</a>. <span class="req">*</span></span>
+                    </label>
+                    <span id="privacyConsent-error" class="field-error"></span>
+                    <label style="display:flex;align-items:flex-start;gap:10px;font-size:14px;color:#4b5563;cursor:pointer;">
+                      <input id="marketingConsent" type="checkbox" style="margin-top:4px;" />
+                      <span>Tôi đồng ý nhận thông tin cập nhật về khóa học, tài liệu kiến thức thương hiệu và sự kiện của Nocal (tùy chọn).</span>
+                    </label>
+                  </div>
+
+                  <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;">
+                    <p class="text-xs text-muted" style="margin:0;">Không yêu cầu thanh toán hoặc tạo tài khoản khi gửi yêu cầu tư vấn.</p>
+                    <button type="submit" class="btn btn-primary btn-lg">Gửi đăng ký</button>
+                  </div>
+                </form>
+              </div>
+            </div>
+
+            <aside style="display:flex;flex-direction:column;gap:20px;">
+              <div class="card-blue">
+                <h2 class="h3-card" style="margin-bottom:14px;">Quy trình sau khi gửi đăng ký</h2>
+                <ol style="padding-left:18px;margin:0;display:flex;flex-direction:column;gap:10px;font-size:14px;color:#4b5563;">
+                  <li><strong style="color:#222;">Đăng ký:</strong> Gửi thông tin và nhận mã hồ sơ.</li>
+                  <li><strong style="color:#222;">Khảo sát đầu vào:</strong> Nocal liên hệ tư vấn và đánh giá hiện trạng.</li>
+                  <li><strong style="color:#222;">Đào tạo và coaching:</strong> Thực hành trực tiếp trên sản phẩm.</li>
+                  <li><strong style="color:#222;">Hoàn thiện kế hoạch:</strong> Nghiệm thu hồ sơ thương hiệu/sản phẩm.</li>
+                  <li><strong style="color:#222;">Hỗ trợ triển khai:</strong> Triển khai truyền thông và đánh giá sau 30 ngày.</li>
+                </ol>
+              </div>
+              <div class="card card-pad">
+                <h3 class="h3-card" style="font-size:16px;color:#1255a6;">🛡️ Cam kết tiếp nhận minh bạch</h3>
+                <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px;font-size:14px;color:#4b5563;">
+                  <li>✓ Không yêu cầu thanh toán khi gửi yêu cầu tư vấn.</li>
+                  <li>✓ Không yêu cầu tạo tài khoản trước khi đăng ký.</li>
+                  <li>✓ Cấp mã hồ sơ tự động ngay sau khi gửi thành công.</li>
+                </ul>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: Thông tin cần chuẩn bị khi đăng ký -->
+      <section class="section-sm bg-light">
+        <div class="container">
+          <div class="grid grid-3">
+            <div class="card card-pad"><h2 class="h3-card" style="font-size:17px;">1. Thông tin định danh đơn vị</h2><p class="text-sm text-muted">Tên đơn vị sản xuất/kinh doanh, địa bàn xã/phường – tỉnh/thành phố và kênh bán hàng hiện có.</p></div>
+            <div class="card card-pad"><h2 class="h3-card" style="font-size:17px;">2. Sản phẩm chủ lực & người đại diện</h2><p class="text-sm text-muted">Mô tả ngắn 1–3 sản phẩm tiêu biểu và cử 01–02 nhân sự phụ trách trực tiếp theo học thực hành.</p></div>
+            <div class="card card-pad"><h2 class="h3-card" style="font-size:17px;">3. Nhu cầu hỗ trợ ưu tiên</h2><p class="text-sm text-muted">Xác định nhu cầu trọng tâm (Thương hiệu, Nội dung, Quảng cáo, Bán hàng, Công nghệ, Phân phối) để xếp nhóm coaching.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 4: Tham chiếu nhanh 04 khóa -->
+      <section class="section-sm bg-white">
+        <div class="container">
+          <p class="eyebrow">Tham chiếu nhanh</p>
+          <h2 class="h2-section" style="font-size:26px;margin-bottom:20px;">Tình trạng 04 khóa đào tạo năm 2027</h2>
+          <div id="reg-courses-quick" class="grid grid-4-cards"></div>
+        </div>
+      </section>
+
+      <!-- Section 5: FAQ đăng ký -->
+      <section class="section-sm bg-light">
+        <div class="container" style="max-width:860px;">
+          <h2 class="h2-section" style="text-align:center;font-size:26px;margin-bottom:24px;">Câu hỏi thường gặp khi đăng ký</h2>
+          <div class="accordion-list">
+            <div class="accordion-item is-open"><button type="button" class="accordion-btn" aria-expanded="true"><span class="h3-card" style="margin:0;font-size:16px;">Gửi form đăng ký có mất phí hay phải tạo tài khoản trước không?</span><span class="accordion-chevron">▾</span></button><div class="accordion-body">Không. Doanh nghiệp không cần thanh toán và không cần tạo tài khoản khi gửi yêu cầu tư vấn.</div></div>
+            <div class="accordion-item"><button type="button" class="accordion-btn" aria-expanded="false"><span class="h3-card" style="margin:0;font-size:16px;">Mã hồ sơ dùng để làm gì?</span><span class="accordion-chevron">▾</span></button><div class="accordion-body">Hệ thống cấp mã hồ sơ (dạng CCTH27-YYYYMMDD-XXXX) giúp doanh nghiệp và bộ phận điều phối đối chiếu trong quá trình tư vấn.</div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 6: Kênh hỗ trợ trực tiếp -->
+      <section class="section-sm bg-white">
+        <div class="container">
+          <div class="card-blue" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;">
+            <div>
+              <h2 class="h3-card">Cần trao đổi trực tiếp với Bộ phận Tuyển sinh Nocal?</h2>
+              <p class="text-sm text-muted">📞 <span data-setting="contact_phone"></span> &nbsp;•&nbsp; ✉️ <span data-setting="contact_email"></span></p>
+            </div>
+            <a href="lien-he.html" class="btn btn-outline">Mở trang Liên hệ</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+  </div>
+  <script src="assets/js/data-store.js"></script>
+  <script src="assets/js/data-loader.js"></script>
+  <script src="assets/js/layout.js"></script>
+  <script src="assets/js/pages.js"></script>
+  <script src="assets/js/forms.js"></script>
+</body>
+</html>

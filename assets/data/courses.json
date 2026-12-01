@@ -1,0 +1,214 @@
+[
+  {
+    "id": "course-1",
+    "title": "Nền tảng thương hiệu",
+    "slug": "nen-tang-thuong-hieu",
+    "quarter": "Quý I / 2027",
+    "quarterNumber": 1,
+    "periodLabel": "01–03/2027",
+    "status": "RECRUITING",
+    "sortOrder": 1,
+    "scheduleApproved": true,
+    "scheduleText": "Tháng 01–03/2027 (04 buổi đào tạo + 04 buổi coaching, 180 phút/buổi)",
+    "location": "Trực tiếp tại Hà Nội kết hợp trực tuyến toàn quốc",
+    "feeText": "Theo gói quyền lợi tham gia (Liên hệ tư vấn)",
+    "description": "Giúp doanh nghiệp, HTX, hộ kinh doanh và chủ thể OCOP xây dựng nền móng chiến lược thương hiệu, định vị sản phẩm, chân dung khách hàng và kế hoạch truyền thông – bán hàng thực tế.",
+    "objectives": "Chuẩn hóa tư duy định vị thương hiệu Việt; hình thành câu chuyện thương hiệu gắn với nguồn gốc và giá trị thực; xác định đúng phân khúc khách hàng và lộ trình hành động 90 ngày.",
+    "targetAudience": "Doanh nghiệp nhỏ và vừa, hợp tác xã, hộ kinh doanh, cơ sở sản xuất và chủ thể OCOP muốn thiết lập bài bản nền tảng thương hiệu trước khi mở rộng truyền thông.",
+    "output": "Hồ sơ thương hiệu; Chân dung khách hàng; Kế hoạch nội dung; Kênh bán; KPI; Kế hoạch phát triển 90 ngày.",
+    "faqs": [
+      {
+        "q": "Khóa I có yêu cầu doanh nghiệp đã có bộ nhận diện hoàn chỉnh chưa?",
+        "a": "Không. Chương trình hỗ trợ khảo sát hiện trạng đầu vào và hướng dẫn thực hành ngay trên sản phẩm thực tế của doanh nghiệp."
+      },
+      {
+        "q": "Số lượng đại diện tham gia mỗi doanh nghiệp là bao nhiêu?",
+        "a": "Mỗi khóa dự kiến tiếp nhận 15–25 doanh nghiệp, mỗi đơn vị cử 01–02 đại diện tham gia (ưu tiên người sáng lập hoặc phụ trách marketing/kinh doanh)."
+      }
+    ],
+    "topics": [
+      {
+        "id": "topic-1",
+        "topicNumber": 1,
+        "title": "Chiến lược, định vị và câu chuyện thương hiệu",
+        "description": "Xác định giá trị cốt lõi, lợi thế cạnh tranh của sản phẩm Việt và cấu trúc câu chuyện thương hiệu thuyết phục.",
+        "content": "Phân tích bối cảnh thị trường, đánh giá nội lực doanh nghiệp/cơ sở sản xuất, xác lập định vị khác biệt và chuẩn hóa câu chuyện thương hiệu gắn với văn hóa – địa phương.",
+        "sessions": [
+          { "id": "s-1", "sessionType": "TRAINING", "sessionNumber": 1, "title": "Đào tạo 1: Chiến lược và định vị thương hiệu Việt" },
+          { "id": "s-2", "sessionType": "TRAINING", "sessionNumber": 2, "title": "Đào tạo 2: Xây dựng câu chuyện thương hiệu từ giá trị thực" },
+          { "id": "s-3", "sessionType": "COACHING", "sessionNumber": 1, "title": "Coaching 1: Rà soát hiện trạng định vị theo nhóm ngành" },
+          { "id": "s-4", "sessionType": "COACHING", "sessionNumber": 2, "title": "Coaching 2: Hoàn thiện hồ sơ và thông điệp thương hiệu" }
+        ]
+      },
+      {
+        "id": "topic-2",
+        "topicNumber": 2,
+        "title": "Khách hàng, sản phẩm và kế hoạch truyền thông – bán hàng",
+        "description": "Nghiên cứu chân dung khách hàng mục tiêu, cấu trúc danh mục sản phẩm và thiết lập kế hoạch truyền thông – bán hàng 90 ngày.",
+        "content": "Xây dựng chân dung khách hàng, hành trình mua hàng, liên kết giá trị sản phẩm với kênh tiếp cận phù hợp và đặt bộ chỉ số KPI đo lường.",
+        "sessions": [
+          { "id": "s-5", "sessionType": "TRAINING", "sessionNumber": 3, "title": "Đào tạo 3: Phân tích khách hàng và cấu trúc danh mục sản phẩm" },
+          { "id": "s-6", "sessionType": "TRAINING", "sessionNumber": 4, "title": "Đào tạo 4: Lập kế hoạch truyền thông – bán hàng và KPI 90 ngày" },
+          { "id": "s-7", "sessionType": "COACHING", "sessionNumber": 3, "title": "Coaching 3: Chỉnh sửa chân dung khách hàng và kế hoạch nội dung" },
+          { "id": "s-8", "sessionType": "COACHING", "sessionNumber": 4, "title": "Coaching 4: Nghiệm thu kế hoạch phát triển thương hiệu 90 ngày" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "course-2",
+    "title": "Giá trị sản phẩm",
+    "slug": "gia-tri-san-pham",
+    "quarter": "Quý II / 2027",
+    "quarterNumber": 2,
+    "periodLabel": "04–06/2027",
+    "status": "UPCOMING",
+    "sortOrder": 2,
+    "scheduleApproved": false,
+    "scheduleText": null,
+    "location": null,
+    "feeText": null,
+    "description": "Tập trung nâng cao năng lực chuẩn hóa chất lượng, bao bì, nhận diện khác biệt của sản phẩm địa phương và triển khai sáng tạo nội dung, PR, quảng cáo hiệu quả.",
+    "objectives": "Chuẩn hóa hồ sơ sản phẩm đáp ứng yêu cầu thị trường và kênh phân phối; nâng cao chất lượng hình ảnh/nội dung giới thiệu sản phẩm và xây dựng kế hoạch PR – quảng cáo phù hợp ngân sách.",
+    "targetAudience": "Doanh nghiệp, HTX, cơ sở sản xuất, chủ thể OCOP đã có sản phẩm và mong muốn nâng cấp bao bì, hồ sơ sản phẩm và truyền thông thương hiệu.",
+    "output": "Hồ sơ sản phẩm; Bộ nội dung ảnh/video; Kế hoạch PR; Kế hoạch quảng cáo; Kế hoạch phân phối.",
+    "faqs": [
+      {
+        "q": "Có cần học Khóa I mới được tham gia Khóa II không?",
+        "a": "Không. Theo mô hình của Nocal, mỗi quý là một khóa độc lập và không yêu cầu người học phải tham gia khóa quý trước."
+      }
+    ],
+    "topics": [
+      {
+        "id": "topic-3",
+        "topicNumber": 3,
+        "title": "Chất lượng, bao bì và giá trị khác biệt",
+        "description": "Chuẩn hóa tiêu chuẩn chất lượng, thiết kế bao bì, nhãn mác và điểm khác biệt cạnh tranh của sản phẩm Việt.",
+        "content": "Đánh giá tính tuân thủ thông tin sản phẩm, nguồn gốc xuất xứ, quy cách đóng gói, nâng tầm giá trị cảm nhận của bao bì và câu chuyện làng nghề/địa phương.",
+        "sessions": [
+          { "id": "s-9", "sessionType": "TRAINING", "sessionNumber": 1, "title": "Đào tạo 1: Chuẩn hóa hồ sơ sản phẩm, chất lượng và nguồn gốc" },
+          { "id": "s-10", "sessionType": "TRAINING", "sessionNumber": 2, "title": "Đào tạo 2: Thiết kế bao bì và gia tăng giá trị khác biệt" },
+          { "id": "s-11", "sessionType": "COACHING", "sessionNumber": 1, "title": "Coaching 1: Đánh giá trực tiếp bao bì và hồ sơ sản phẩm thực tế" },
+          { "id": "s-12", "sessionType": "COACHING", "sessionNumber": 2, "title": "Coaching 2: Tối ưu điểm bán hàng độc nhất (USP) của sản phẩm" }
+        ]
+      },
+      {
+        "id": "topic-4",
+        "topicNumber": 4,
+        "title": "Sáng tạo nội dung, PR và quảng cáo",
+        "description": "Phương pháp sản xuất tư liệu ảnh/video, viết bài PR báo chí và hoạch định quảng cáo số, OOH/DOOH phù hợp nguồn lực.",
+        "content": "Xây dựng brief sáng tạo ảnh/video, quy trình biên tập thông cáo/bài PR và phân bổ ngân sách quảng cáo theo mục tiêu từng giai đoạn.",
+        "sessions": [
+          { "id": "s-13", "sessionType": "TRAINING", "sessionNumber": 3, "title": "Đào tạo 3: Sáng tạo nội dung ảnh/video và kể chuyện sản phẩm" },
+          { "id": "s-14", "sessionType": "TRAINING", "sessionNumber": 4, "title": "Đào tạo 4: Hoạch định PR báo chí và quảng cáo đa kênh" },
+          { "id": "s-15", "sessionType": "COACHING", "sessionNumber": 3, "title": "Coaching 3: Chỉnh sửa brief nội dung và bản thảo thông điệp PR" },
+          { "id": "s-16", "sessionType": "COACHING", "sessionNumber": 4, "title": "Coaching 4: Hoàn thiện kế hoạch PR, quảng cáo và phân phối" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "course-3",
+    "title": "Kinh doanh số",
+    "slug": "kinh-doanh-so",
+    "quarter": "Quý III / 2027",
+    "quarterNumber": 3,
+    "periodLabel": "07–09/2027",
+    "status": "UPCOMING",
+    "sortOrder": 3,
+    "scheduleApproved": false,
+    "scheduleText": null,
+    "location": null,
+    "feeText": null,
+    "description": "Đồng hành cùng doanh nghiệp chuyển dịch và tối ưu hoạt động thương mại điện tử, bán hàng đa kênh, quản trị cộng đồng, dữ liệu và ứng dụng công nghệ AI.",
+    "objectives": "Thiết lập và chuẩn hóa vận hành gian hàng trên Nocal Mall và các kênh số; ứng dụng dữ liệu khách hàng và công cụ AI để tối ưu nội dung, chăm sóc và chuyển đổi đơn hàng.",
+    "targetAudience": "Doanh nghiệp, HTX, hộ kinh doanh muốn mở rộng kênh bán trực tuyến, chuẩn hóa gian hàng số và ứng dụng AI vào vận hành marketing.",
+    "output": "Kế hoạch vận hành thương hiệu số; Kế hoạch nội dung số; Kế hoạch vận hành kênh bán; Hệ thống báo cáo.",
+    "faqs": [
+      {
+        "q": "Doanh nghiệp ít nhân sự công nghệ có theo kịp Khóa III không?",
+        "a": "Chương trình thiết kế theo hướng thực hành cầm tay chỉ việc với sự đồng hành của đội ngũ coach và chuyên gia theo từng nhóm nhỏ khoảng 05 doanh nghiệp."
+      }
+    ],
+    "topics": [
+      {
+        "id": "topic-5",
+        "topicNumber": 5,
+        "title": "Thương mại điện tử và bán hàng đa kênh",
+        "description": "Vận hành gian hàng trên Nocal Mall, nền tảng số và kết nối đồng bộ giữa kênh trực tuyến với kênh truyền thống.",
+        "content": "Chuẩn hóa danh mục sản phẩm số, tối ưu trải nghiệm gian hàng, quy trình xử lý đơn hàng và phối hợp nội dung thúc đẩy chuyển đổi đa kênh.",
+        "sessions": [
+          { "id": "s-17", "sessionType": "TRAINING", "sessionNumber": 1, "title": "Đào tạo 1: Chiến lược thương mại điện tử và bán hàng đa kênh" },
+          { "id": "s-18", "sessionType": "TRAINING", "sessionNumber": 2, "title": "Đào tạo 2: Chuẩn hóa gian hàng Nocal Mall và tối ưu chuyển đổi" },
+          { "id": "s-19", "sessionType": "COACHING", "sessionNumber": 1, "title": "Coaching 1: Rà soát gian hàng thực tế và quy trình bán hàng số" },
+          { "id": "s-20", "sessionType": "COACHING", "sessionNumber": 2, "title": "Coaching 2: Thiết lập kế hoạch vận hành kênh bán hàng quý III" }
+        ]
+      },
+      {
+        "id": "topic-6",
+        "topicNumber": 6,
+        "title": "Quản trị cộng đồng, dữ liệu và công nghệ AI",
+        "description": "Xây dựng cộng đồng khách hàng trung thành, đọc hiểu dữ liệu bán hàng và ứng dụng AI an toàn, hiệu quả trong vận hành.",
+        "content": "Phát triển cộng đồng trên Nocal Social và mạng xã hội, quản trị dữ liệu khách hàng đúng quy chuẩn và ứng dụng AI hỗ trợ sáng tạo nội dung, phân tích báo cáo.",
+        "sessions": [
+          { "id": "s-21", "sessionType": "TRAINING", "sessionNumber": 3, "title": "Đào tạo 3: Xây dựng cộng đồng khách hàng và quản trị dữ liệu" },
+          { "id": "s-22", "sessionType": "TRAINING", "sessionNumber": 4, "title": "Đào tạo 4: Ứng dụng công nghệ AI trong nội dung và báo cáo kinh doanh" },
+          { "id": "s-23", "sessionType": "COACHING", "sessionNumber": 3, "title": "Coaching 3: Thực hành quy trình AI và chăm sóc cộng đồng" },
+          { "id": "s-24", "sessionType": "COACHING", "sessionNumber": 4, "title": "Coaching 4: Hoàn thiện kế hoạch vận hành thương hiệu số và báo cáo" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "course-4",
+    "title": "Mở rộng thị trường",
+    "slug": "mo-rong-thi-truong",
+    "quarter": "Quý IV / 2027",
+    "quarterNumber": 4,
+    "periodLabel": "10–12/2027",
+    "status": "UPCOMING",
+    "sortOrder": 4,
+    "scheduleApproved": false,
+    "scheduleText": null,
+    "location": null,
+    "feeText": null,
+    "description": "Trang bị năng lực mở rộng hệ thống phân phối, kết nối đối tác bán hàng, tổ chức chiến dịch tăng trưởng cuối năm và xây dựng kế hoạch phát triển năm 2028.",
+    "objectives": "Chuẩn hóa hồ sơ năng lực làm việc với nhà phân phối; triển khai chiến dịch bán hàng bài bản và hoàn thiện bản kế hoạch tổng thể kèm ngân sách cho năm 2028.",
+    "targetAudience": "Doanh nghiệp, HTX, cơ sở sản xuất có nhu cầu mở rộng điểm bán, kết nối nhà phân phối và hoạch định chiến lược tăng trưởng năm 2028.",
+    "output": "Kế hoạch tổng thể; Ngân sách; Mục tiêu năm tiếp theo; Kế hoạch tăng trưởng năm 2028.",
+    "faqs": [
+      {
+        "q": "Kết quả đầu ra của Khóa IV là gì?",
+        "a": "Mỗi doanh nghiệp hoàn thiện một bản kế hoạch tổng thể phát triển thương hiệu – phân phối, dự toán ngân sách và lộ trình mục tiêu tăng trưởng năm 2028."
+      }
+    ],
+    "topics": [
+      {
+        "id": "topic-7",
+        "topicNumber": 7,
+        "title": "Mở rộng thị trường và hệ thống phân phối",
+        "description": "Xây dựng chính sách thương mại, hồ sơ chào hàng và quy trình làm việc với đối tác, nhà phân phối.",
+        "content": "Phân tích kênh phân phối truyền thống và hiện đại, chuẩn hóa điều kiện hợp tác, chính sách chiết khấu và kết nối đầu mối thị trường.",
+        "sessions": [
+          { "id": "s-25", "sessionType": "TRAINING", "sessionNumber": 1, "title": "Đào tạo 1: Chiến lược mở rộng thị trường và lựa chọn kênh phân phối" },
+          { "id": "s-26", "sessionType": "TRAINING", "sessionNumber": 2, "title": "Đào tạo 2: Hồ sơ năng lực và chính sách hợp tác nhà phân phối" },
+          { "id": "s-27", "sessionType": "COACHING", "sessionNumber": 1, "title": "Coaching 1: Chuẩn hóa hồ sơ chào hàng và điều kiện phân phối" },
+          { "id": "s-28", "sessionType": "COACHING", "sessionNumber": 2, "title": "Coaching 2: Thực hành đàm phán và kết nối đầu mối phân phối" }
+        ]
+      },
+      {
+        "id": "topic-8",
+        "topicNumber": 8,
+        "title": "Chiến dịch bán hàng và chiến lược tăng trưởng",
+        "description": "Thiết kế chiến dịch bán hàng cao điểm, cân đối ngân sách và lập kế hoạch tăng trưởng năm 2028.",
+        "content": "Lập kế hoạch chiến dịch bán hàng tích hợp, quản trị ngân sách marketing – bán hàng và thiết lập mục tiêu tăng trưởng năm tiếp theo.",
+        "sessions": [
+          { "id": "s-29", "sessionType": "TRAINING", "sessionNumber": 3, "title": "Đào tạo 3: Thiết kế chiến dịch bán hàng tích hợp đa kênh" },
+          { "id": "s-30", "sessionType": "TRAINING", "sessionNumber": 4, "title": "Đào tạo 4: Hoạch định ngân sách và chiến lược tăng trưởng 2028" },
+          { "id": "s-31", "sessionType": "COACHING", "sessionNumber": 3, "title": "Coaching 3: Thẩm định kế hoạch chiến dịch bán hàng và ngân sách" },
+          { "id": "s-32", "sessionType": "COACHING", "sessionNumber": 4, "title": "Coaching 4: Tổng kết và nghiệm thu Kế hoạch tăng trưởng 2028" }
+        ]
+      }
+    ]
+  }
+]

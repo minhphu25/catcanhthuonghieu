@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Liên hệ | Cất Cánh Thương Hiệu 2027 – Nocal</title>
+  <link rel="icon" href="assets/images/logo-nocal.png" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <a href="#main-content" class="sr-only skip-link">Chuyển đến nội dung chính</a>
+    <div id="site-header"></div>
+    <main id="main-content">
+      <section class="section-sm bg-light border-b" style="padding:52px 0;">
+        <div class="container">
+          <nav aria-label="Breadcrumb" class="breadcrumb"><a href="index.html">Trang chủ</a><span>›</span><span class="breadcrumb-current">Liên hệ</span></nav>
+          <p class="eyebrow">Hỗ trợ & Tư vấn</p>
+          <h1 class="h1-page">Liên Hệ Ban Điều Phối Chương Trình</h1>
+          <p class="lead" style="max-width:740px;">Kết nối trực tiếp với Nocal để giải đáp thắc mắc về khóa đào tạo, quyền lợi doanh nghiệp, chuyên mục sản phẩm địa phương hoặc hợp tác.</p>
+        </div>
+      </section>
+
+      <section class="section bg-white">
+        <div class="container">
+          <div class="split-form">
+            <div style="display:flex;flex-direction:column;gap:24px;">
+              <div class="card-blue">
+                <h2 class="h3-card" style="font-size:20px;margin-bottom:14px;">Thông tin liên hệ <span data-setting="organization_name">Nocal</span></h2>
+                <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px;font-size:14px;">
+                  <li>👤 <strong>Đầu mối:</strong> <span data-setting="contact_person"></span></li>
+                  <li>📍 <strong>Địa chỉ:</strong> <span data-setting="contact_address"></span></li>
+                  <li>📞 <strong>Điện thoại:</strong> <span data-setting="contact_phone"></span></li>
+                  <li>✉️ <strong>Email:</strong> <span data-setting="contact_email"></span></li>
+                </ul>
+                <p class="text-xs text-muted" style="margin-top:14px;padding-top:10px;border-top:1px solid #dbeafe;">Pháp nhân: <span data-setting="legal_entity"></span></p>
+              </div>
+              <div>
+                <h2 class="h3-card" style="font-size:20px;margin-bottom:14px;">Câu hỏi thường gặp</h2>
+                <div class="accordion-list">
+                  <div class="accordion-item is-open"><button type="button" class="accordion-btn" aria-expanded="true"><span class="h3-card" style="margin:0;font-size:15px;">Thời gian tiếp nhận tư vấn của bộ phận điều phối?</span><span class="accordion-chevron">▾</span></button><div class="accordion-body">Sau khi doanh nghiệp gửi biểu mẫu đăng ký hoặc liên hệ trực tuyến, bộ phận phụ trách sẽ chủ động liên hệ lại theo thông tin đã đăng ký.</div></div>
+                  <div class="accordion-item"><button type="button" class="accordion-btn" aria-expanded="false"><span class="h3-card" style="margin:0;font-size:15px;">Muốn giới thiệu sản phẩm trên chuyên mục Sản phẩm Việt thì liên hệ thế nào?</span><span class="accordion-chevron">▾</span></button><div class="accordion-body">Chủ thể hoặc đầu mối xã/phường gửi thông tin qua biểu mẫu Liên hệ hoặc Đăng ký kèm tên sản phẩm chủ lực và địa bàn.</div></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-container">
+              <div class="alert alert-success contact-success" style="display:none;">
+                <div>
+                  <strong>Đã tiếp nhận thông tin</strong>
+                  <p class="contact-success-msg" style="margin:6px 0 12px;"></p>
+                  <button type="button" class="btn btn-outline btn-sm btn-reset-contact">Gửi nội dung khác</button>
+                </div>
+              </div>
+              <form data-contact-form="CONTACT" novalidate class="form-card">
+                <h3 class="h3-card" style="font-size:20px;margin-bottom:16px;">Gửi tin nhắn liên hệ</h3>
+                <div class="alert alert-error contact-error" style="display:none;margin-bottom:16px;"></div>
+                <input type="text" name="websiteConfirm" style="display:none;" tabindex="-1" autocomplete="off" />
+                <div class="grid grid-2" style="gap:14px;margin-bottom:14px;">
+                  <div class="field"><label class="field-label">Họ và tên <span class="req">*</span></label><input type="text" name="fullName" class="input" required /></div>
+                  <div class="field"><label class="field-label">Đơn vị / Tổ chức</label><input type="text" name="organization" class="input" /></div>
+                  <div class="field"><label class="field-label">Số điện thoại <span class="req">*</span></label><input type="tel" name="phone" class="input" required /></div>
+                  <div class="field"><label class="field-label">Email</label><input type="email" name="email" class="input" /></div>
+                </div>
+                <div class="field" style="margin-bottom:14px;"><label class="field-label">Chủ đề <span class="req">*</span></label><input type="text" name="subject" class="input" required /></div>
+                <div class="field" style="margin-bottom:18px;"><label class="field-label">Nội dung chi tiết <span class="req">*</span></label><textarea name="message" class="textarea" required></textarea></div>
+                <button type="submit" class="btn btn-primary">Gửi liên hệ</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <div id="site-footer"></div>
+  </div>
+  <script src="assets/js/data-store.js"></script>
+  <script src="assets/js/data-loader.js"></script>
+  <script src="assets/js/layout.js"></script>
+  <script src="assets/js/pages.js"></script>
+  <script src="assets/js/forms.js"></script>
+</body>
+</html>

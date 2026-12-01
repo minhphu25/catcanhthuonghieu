@@ -1,0 +1,34 @@
+[
+  {
+    "id": "pt-1",
+    "name": "Mạng lưới Chuyên gia Thương hiệu Việt (Mẫu)",
+    "logo": null,
+    "description": "Đội ngũ giảng viên và cố vấn thực chiến trong lĩnh vực định vị thương hiệu, bao bì và truyền thông sản phẩm.",
+    "website": "",
+    "cooperationType": "Đối tác chuyên môn"
+  },
+  {
+    "id": "pt-2",
+    "name": "Hệ sinh thái Truyền thông & Báo chí (Mẫu)",
+    "logo": null,
+    "description": "Phối hợp biên tập và đăng tải các tuyến bài viết về doanh nghiệp tiêu biểu, câu chuyện làng nghề và sản phẩm Việt.",
+    "website": "",
+    "cooperationType": "Đối tác truyền thông"
+  },
+  {
+    "id": "pt-3",
+    "name": "Đối tác Quảng cáo Số & OOH/DOOH (Mẫu)",
+    "logo": null,
+    "description": "Kết nối giải pháp truyền thông ngoài trời và quảng cáo kỹ thuật số theo phạm vi hợp tác từng khóa.",
+    "website": "",
+    "cooperationType": "Đối tác quảng cáo"
+  },
+  {
+    "id": "pt-4",
+    "name": "Mạng lưới Đầu mối Xã/Phường & Phân phối (Mẫu)",
+    "logo": null,
+    "description": "Kết nối tiếp nhận hồ sơ sản phẩm địa phương và mở rộng điểm bán, kênh phân phối sản phẩm Việt.",
+    "website": "",
+    "cooperationType": "Đối tác địa phương"
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "news-1",
+    "title": "Kế hoạch Chương trình Cất Cánh Thương Hiệu 2027: Đồng hành cùng sản phẩm Việt",
+    "slug": "ke-hoach-chuong-trinh-cat-canh-thuong-hieu-2027",
+    "category": "Tin chương trình",
+    "excerpt": "Nocal công bố khung kế hoạch năm 2027 gồm 04 khóa đào tạo độc lập theo quý, 08 chủ đề thực tiễn, 16 buổi đào tạo và 16 buổi coaching dành cho doanh nghiệp, HTX, hộ kinh doanh và chủ thể OCOP.",
+    "content": "Chương trình **Cất Cánh Thương Hiệu 2027** được Nocal xây dựng nhằm đồng hành cùng doanh nghiệp nhỏ và vừa, hợp tác xã, hộ kinh doanh, cơ sở sản xuất và chủ thể OCOP trên hành trình chuẩn hóa và phát triển thương hiệu bền vững.\n\n### Cấu trúc triển khai dự kiến năm 2027\nTheo kế hoạch tổng thể, chương trình diễn ra xuyên suốt từ tháng 01 đến tháng 12/2027 với 04 khóa đào tạo độc lập theo từng quý:\n- **Quý I (01–03/2027) – Nền tảng thương hiệu:** Chiến lược, định vị, câu chuyện thương hiệu và kế hoạch truyền thông – bán hàng 90 ngày.\n- **Quý II (04–06/2027) – Giá trị sản phẩm:** Chất lượng, bao bì, giá trị khác biệt và sáng tạo nội dung, PR, quảng cáo.\n- **Quý III (07–09/2027) – Kinh doanh số:** Thương mại điện tử, bán hàng đa kênh, quản trị cộng đồng, dữ liệu và công nghệ AI.\n- **Quý IV (10–12/2027) – Mở rộng thị trường:** Hệ thống phân phối, chiến dịch bán hàng và chiến lược tăng trưởng năm 2028.\n\n### Phương thức thực hành trên sản phẩm thật\nMỗi khóa dự kiến tiếp nhận 15–25 doanh nghiệp, chia thành các nhóm nhỏ để kết hợp 04 buổi đào tạo chuyên môn và 04 buổi coaching trực tiếp trên chính sản phẩm của doanh nghiệp.",
+    "thumbnail": "assets/images/about-training-coaching.jpg",
+    "author": "Ban Điều phối Chương trình Nocal",
+    "publishedAt": "2026-12-01",
+    "featured": true
+  },
+  {
+    "id": "news-2",
+    "title": "Từ sản phẩm địa phương đến thương hiệu có định vị rõ ràng: 5 bước khởi đầu cho SME và OCOP",
+    "slug": "tu-san-pham-dia-phuong-den-thuong-hieu-co-dinh-vi-ro-rang",
+    "category": "Kiến thức thương hiệu",
+    "excerpt": "Nhiều cơ sở sản xuất và chủ thể OCOP sở hữu nguồn nguyên liệu tốt nhưng gặp khó khăn khi tiếp cận thị trường rộng lớn do thiếu câu chuyện định vị và hồ sơ sản phẩm chuẩn hóa.",
+    "content": "Sở hữu sản phẩm chất lượng và nguồn nguyên liệu bản địa là lợi thế lớn của các doanh nghiệp nhỏ và vừa, hợp tác xã và chủ thể OCOP Việt Nam. Tuy nhiên, để sản phẩm vượt ra khỏi phạm vi bán lẻ truyền thống, doanh nghiệp cần đầu tư bài bản vào năng lực thương hiệu.\n\n### 5 bước nền tảng doanh nghiệp cần chuẩn hóa\n1. **Xác định rõ giá trị khác biệt:** Trả lời câu hỏi vì sao khách hàng nên chọn sản phẩm của bạn thay vì sản phẩm tương đồng trên thị trường.\n2. **Kể câu chuyện dựa trên nguồn gốc thật:** Con người, vùng nguyên liệu, quy trình sản xuất và tâm huyết của người làm nghề là chất liệu tạo niềm tin bền vững nhất.\n3. **Chuẩn hóa bao bì và thông tin sản phẩm:** Bao bì không chỉ bảo vệ sản phẩm mà còn truyền tải sự chuyên nghiệp, minh bạch nguồn gốc và quy cách sử dụng.\n4. **Xây dựng chân dung khách hàng rõ ràng:** Hiểu đúng người mua giúp tối ưu thông điệp truyền thông và lựa chọn đúng kênh bán.\n5. **Lập kế hoạch 90 ngày có đo lường:** Chuyển ý tưởng thành danh sách việc cần làm cụ thể, gắn với chỉ số theo dõi phù hợp nguồn lực của đơn vị.",
+    "thumbnail": "assets/images/seminar-presentation.jpg",
+    "author": "Tổ Chuyên môn Nocal",
+    "publishedAt": "2026-11-28",
+    "featured": false
+  },
+  {
+    "id": "news-3",
+    "title": "Cất Cánh Thương Hiệu và Hương Sắc Việt Nam: Kết nối tư liệu sản phẩm và văn hóa địa phương",
+    "slug": "cat-canh-thuong-hieu-va-huong-sac-viet-nam-ket-noi-gia-tri-viet",
+    "category": "Sản phẩm địa phương",
+    "excerpt": "Cơ chế phối hợp minh bạch giữa chương trình đào tạo doanh nghiệp và sân chơi sáng tạo ảnh, video về con người, văn hóa và sản phẩm Việt Nam.",
+    "content": "Trong năm 2027, **Cất Cánh Thương Hiệu** và **Hương Sắc Việt Nam** phối hợp trên tinh thần cùng lan tỏa giá trị sản phẩm, con người và văn hóa Việt Nam, nhưng giữ ranh giới rõ ràng về mục tiêu và quy trình vận hành.\n\n### Cơ chế phối hợp minh bạch\n- **Vai trò doanh nghiệp:** Chủ động đăng ký chia sẻ tư liệu, câu chuyện sản xuất, địa điểm làng nghề hoặc sản phẩm hợp pháp để làm nguồn cảm hứng thực tế.\n- **Tính độc lập của nhà sáng tạo:** Thí sinh tham gia Hương Sắc Việt Nam sáng tạo tác phẩm ảnh, video hoàn toàn độc lập theo thể lệ cuộc thi.\n- **Không ưu tiên chấm giải:** Việc doanh nghiệp tham gia khóa đào tạo Cất Cánh Thương Hiệu hoàn toàn tách biệt và không tạo bất kỳ lợi thế nào trong kết quả chấm giải cuộc thi.",
+    "thumbnail": "assets/images/huong-sac-viet-nam.jpg",
+    "author": "Ban Truyền thông Chương trình",
+    "publishedAt": "2026-11-25",
+    "featured": false
+  },
+  {
+    "id": "news-4",
+    "title": "Chuẩn hóa bao bì và hồ sơ năng lực: Chìa khóa đưa đặc sản vùng miền vào kênh phân phối hiện đại",
+    "slug": "chuan-hoa-bao-bi-va-ho-so-nang-luc-san-pham-dia-phuong",
+    "category": "Câu chuyện thương hiệu",
+    "excerpt": "Từ thực tế nhiều hợp tác xã và xưởng nghề, việc nâng cấp bao bì gắn với câu chuyện nguồn gốc rõ ràng giúp tăng độ tin cậy khi làm việc với nhà phân phối.",
+    "content": "Khi tiếp cận các đối tác phân phối và sàn thương mại điện tử, bao bì và hồ sơ sản phẩm là điểm chạm đầu tiên quyết định khả năng hợp tác.\n\n### Những hạng mục doanh nghiệp cần chuẩn bị\n- **Thông tin nguồn gốc minh bạch:** Vùng nguyên liệu, quy trình sản xuất, quy cách đóng gói và hướng dẫn bảo quản.\n- **Hình ảnh và tư liệu chân thực:** Bộ ảnh sản phẩm rõ nét kèm tư liệu quy trình tại cơ sở sản xuất hoặc làng nghề.\n- **Chính sách hợp tác rõ ràng:** Bảng thông số sản phẩm, năng lực cung ứng theo tháng và điều kiện phân phối.",
+    "thumbnail": "assets/images/craft-products-vietnam.jpg",
+    "author": "Tổ Kết nối Thị trường Nocal",
+    "publishedAt": "2026-11-20",
+    "featured": false
+  }
+]

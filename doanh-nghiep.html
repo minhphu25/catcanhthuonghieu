@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Doanh nghiệp Việt | Cất Cánh Thương Hiệu 2027 – Nocal</title>
+  <link rel="icon" href="assets/images/logo-nocal.png" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <a href="#main-content" class="sr-only skip-link">Chuyển đến nội dung chính</a>
+    <div id="site-header"></div>
+    <main id="main-content">
+      <section class="section-sm bg-light border-b" style="padding:52px 0;">
+        <div class="container">
+          <nav aria-label="Breadcrumb" class="breadcrumb"><a href="index.html">Trang chủ</a><span>›</span><span class="breadcrumb-current">Doanh nghiệp</span></nav>
+          <p class="eyebrow">Hồ sơ doanh nghiệp</p>
+          <h1 class="h1-page">Doanh Nghiệp & Câu Chuyện Thương Hiệu</h1>
+          <p class="lead" style="max-width:740px;">Giới thiệu các doanh nghiệp, hợp tác xã, hộ kinh doanh, cơ sở sản xuất và chủ thể OCOP tiêu biểu.</p>
+        </div>
+      </section>
+      <section class="section bg-white">
+        <div class="container">
+          <form id="ent-filter-form" class="filter-bar cols-5">
+            <div class="field"><label for="ent-q" class="field-label text-xs" style="color:#1255a6;text-transform:uppercase;">Tìm kiếm</label><input id="ent-q" type="text" class="input" placeholder="Tên doanh nghiệp..." /></div>
+            <div class="field"><label for="ent-industry" class="field-label text-xs" style="color:#1255a6;text-transform:uppercase;">Ngành hàng</label><input id="ent-industry" type="text" class="input" placeholder="Ví dụ: Nông sản, Trà..." /></div>
+            <div class="field"><label for="ent-province" class="field-label text-xs" style="color:#1255a6;text-transform:uppercase;">Địa phương</label><select id="ent-province" class="select"><option value="">Tất cả tỉnh/thành</option></select></div>
+            <div class="field"><label for="ent-course" class="field-label text-xs" style="color:#1255a6;text-transform:uppercase;">Khóa học</label><select id="ent-course" class="select"><option value="">Tất cả các khóa</option></select></div>
+            <div style="display:flex;align-items:flex-end;gap:8px;"><button type="submit" class="btn btn-primary" style="flex:1;">Lọc</button><button type="button" id="ent-filter-reset" class="btn btn-outline btn-sm" style="min-height:44px;">Xóa</button></div>
+          </form>
+          <div id="enterprises-grid" class="grid grid-3"></div>
+        </div>
+      </section>
+      <section class="cta-banner">
+        <div class="container"><div class="cta-banner-inner"><div><h2 style="font-size:28px;font-weight:800;margin:0;">Đăng ký tham gia cùng cộng đồng doanh nghiệp Việt</h2></div><a href="dang-ky.html" class="btn btn-white btn-lg">Đăng ký tham gia →</a></div></div>
+      </section>
+    </main>
+    <div id="site-footer"></div>
+  </div>
+  <script src="assets/js/data-store.js"></script>
+  <script src="assets/js/data-loader.js"></script>
+  <script src="assets/js/layout.js"></script>
+  <script src="assets/js/pages.js"></script>
+</body>
+</html>
