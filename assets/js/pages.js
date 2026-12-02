@@ -341,7 +341,14 @@
   }
 
   async function initHomePage() {
-    if (!document.getElementById("home-quarter-tabs") && !document.getElementById("home-courses-grid")) return;
+    if (
+      !document.getElementById("home-journey-tabs") &&
+      !document.getElementById("home-partners-grid") &&
+      !document.getElementById("home-quarter-tabs") &&
+      !document.getElementById("home-courses-grid")
+    ) {
+      return;
+    }
     const [courses, products, news, experts, partners, settings] = await Promise.all([
       loadJson("courses"),
       loadJson("products"),
@@ -571,28 +578,38 @@
       });
     }
 
+    const HIGHLIGHT_RE =
+      /(\b\d{1,2}(?:[–-]\d{1,2})?\s*(?:buổi|phút|nhóm|doanh nghiệp|hồ sơ|đại diện|chủ đề|báo cáo|ngày)(?:\/(?:khóa|buổi|nhóm))?|Nocal Mall|Nocal Social|OOH\/DOOH|OOH|DOOH|Hương Sắc Việt Nam|OCOP|PR)/gi;
+
+    function highlightText(str) {
+      return escapeHtml(str).replace(HIGHLIGHT_RE, '<mark class="hl-term">$1</mark>');
+    }
+
     function renderList() {
       const list = activeCat ? benefits.filter((b) => b.category === activeCat) : benefits;
       grid.innerHTML = list
-        .map(
-          (b) => `
+        .map((b) => {
+          const tagsHtml = Array.isArray(b.highlights) && b.highlights.length
+            ? `<div class="benefit-tags">${b.highlights.map((tag) => `<span class="benefit-tag">✦ ${escapeHtml(tag)}</span>`).join("")}</div>`
+            : "";
+          return `
         <article class="card card-pad">
           <div>
             <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;margin-bottom:10px;">
               <span style="font-size:12px;font-weight:700;text-transform:uppercase;color:#1255a6;">${escapeHtml(b.category)}</span>
               <span class="badge ${b.approvalStatus === "APPROVED" ? "badge-green" : "badge-amber"}">${b.approvalStatus === "APPROVED" ? "Đã phê duyệt" : "Đề xuất theo kế hoạch"}</span>
             </div>
-            <h3 class="h3-card">${escapeHtml(b.title)}</h3>
-            <p class="text-sm text-muted" style="margin-bottom:14px;">${escapeHtml(b.description)}</p>
-            <div style="border-top:1px solid #f1f5f9;padding-top:12px;display:flex;flex-direction:column;gap:8px;font-size:14px;">
-              <p><strong>Đầu ra dự kiến:</strong> <span class="text-muted">${escapeHtml(b.deliverables)}</span></p>
-              <p><strong>Đối tượng áp dụng:</strong> <span class="text-muted">${escapeHtml(b.targetAudience)}</span></p>
-              <p><strong>Điều kiện:</strong> <span class="text-muted">${escapeHtml(b.conditions)}</span></p>
-              <p><strong>Quy trình:</strong> <span class="text-muted">${escapeHtml(b.implementationProcess)}</span></p>
+            <h3 class="h3-card benefit-card-title">${escapeHtml(b.title)}</h3>
+            <p class="text-sm text-muted" style="margin-bottom:12px;">${highlightText(b.description)}</p>
+            ${tagsHtml}
+            <div style="border-top:1px solid #e2e8f0;padding-top:12px;display:flex;flex-direction:column;gap:6px;font-size:14px;">
+              <p style="margin:0;"><strong class="meta-label">Đầu ra:</strong> <span class="text-muted">${highlightText(b.deliverables)}</span></p>
+              <p style="margin:0;"><strong class="meta-label">Áp dụng:</strong> <span class="text-muted">${highlightText(b.targetAudience)}</span></p>
+              <p style="margin:0;"><strong class="meta-label">Điều kiện:</strong> <span class="text-muted">${highlightText(b.conditions)}</span></p>
             </div>
           </div>
-        </article>`
-        )
+        </article>`;
+        })
         .join("");
     }
 

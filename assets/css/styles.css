@@ -236,8 +236,8 @@ main {
 .h2-section {
   font-size: 26px;
   line-height: 1.25;
-  font-weight: 700;
-  color: var(--color-text-dark);
+  font-weight: 800;
+  color: var(--color-primary);
   margin-bottom: 12px;
 }
 
@@ -251,8 +251,12 @@ main {
   font-size: 19px;
   line-height: 1.35;
   font-weight: 700;
-  color: var(--color-text-dark);
+  color: var(--color-primary);
   margin-bottom: 8px;
+}
+
+.accordion-btn .h3-card {
+  color: var(--color-text-dark);
 }
 
 .lead {
@@ -1885,4 +1889,232 @@ main {
     );
   color: var(--color-white);
   padding: 64px 0;
+}
+
+/* Challenge List with Large Icons (Gioi thieu) */
+.challenge-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.challenge-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 14px;
+  background: var(--color-white);
+  border: 1px solid var(--color-light-blue);
+  border-radius: var(--radius-md);
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--color-text-dark);
+}
+
+.challenge-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-sm);
+  background: var(--color-light-blue);
+  color: var(--color-primary);
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.challenge-icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+/* Process Flow with Curved Corner Arrows (Quyen loi) */
+.process-flow-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 48px;
+  padding-top: 20px;
+}
+
+@media (min-width: 640px) {
+  .process-flow-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 54px 30px;
+    padding-top: 58px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .process-flow-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 34px;
+    padding-top: 64px;
+  }
+}
+
+.process-box {
+  position: relative;
+  background: var(--color-white);
+  border: 1.5px solid var(--color-light-blue);
+  border-radius: var(--radius-md);
+  padding: 28px 22px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 136px;
+  transition: transform 0.18s, border-color 0.18s, box-shadow 0.18s;
+}
+
+.process-box:hover {
+  transform: translateY(-3px);
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-md);
+}
+
+.process-box-title {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 700;
+  color: var(--color-text-dark);
+}
+
+/* Curved corner connector arching cleanly from top of one box into top of next box */
+.process-arrow-corner {
+  display: none;
+}
+
+@media (min-width: 640px) and (max-width: 1023px) {
+  .process-box:nth-child(odd) .process-arrow-corner {
+    display: block;
+    position: absolute;
+    top: -50px;
+    right: -66px;
+    width: 102px;
+    height: 68px;
+    filter: drop-shadow(0 6px 14px rgba(18, 85, 166, 0.25));
+    pointer-events: none;
+    z-index: 3;
+  }
+}
+
+@media (min-width: 1024px) {
+  .process-arrow-corner {
+    display: block;
+    position: absolute;
+    top: -56px;
+    right: -74px;
+    width: 114px;
+    height: 76px;
+    filter: drop-shadow(0 8px 16px rgba(18, 85, 166, 0.26));
+    pointer-events: none;
+    z-index: 3;
+  }
+}
+
+/* Mobile downward curved connector between stacked boxes */
+.process-arrow-down {
+  display: block;
+  position: absolute;
+  bottom: -54px;
+  right: 16px;
+  width: 68px;
+  height: 68px;
+  filter: drop-shadow(0 6px 14px rgba(18, 85, 166, 0.24));
+  pointer-events: none;
+  z-index: 3;
+}
+
+@media (min-width: 640px) {
+  .process-arrow-down {
+    display: none;
+  }
+}
+
+/* Benefit Highlight Pills & Inline Term Highlighting */
+.benefit-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.benefit-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 11px;
+  border-radius: var(--radius-pill);
+  background: var(--color-bg-light);
+  border: 1px solid var(--color-light-blue);
+  color: var(--color-primary);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.hl-term {
+  background: var(--color-light-blue);
+  color: var(--color-primary);
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 4px;
+}
+
+.h3-card.benefit-card-title,
+.benefit-card-title {
+  display: inline-block;
+  background: var(--color-primary);
+  color: var(--color-white);
+  font-size: 17px;
+  line-height: 1.35;
+  font-weight: 700;
+  padding: 9px 20px;
+  border-radius: var(--radius-pill);
+  box-shadow: 0 6px 16px rgba(18, 85, 166, 0.22);
+  margin-bottom: 14px;
+}
+
+.meta-label {
+  color: var(--color-text-dark);
+  font-weight: 700;
+}
+
+/* Large Checkmark Icon List (Gioi thieu) */
+.check-big-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.check-big-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 15px;
+  color: var(--color-text-dark);
+}
+
+.check-big-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 9999px;
+  background: var(--color-light-blue);
+  color: var(--color-primary);
+  flex-shrink: 0;
+}
+
+.check-big-icon svg {
+  width: 20px;
+  height: 20px;
 }

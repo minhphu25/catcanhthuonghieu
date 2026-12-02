@@ -1,7 +1,7 @@
 [
   {
     "id": "ent-1",
-    "name": "Hợp tác xã Trà Shan Tuyết Bản Mộc (Dữ liệu mẫu)",
+    "name": "Hợp tác xã Trà Shan Tuyết Bản Mộc ",
     "slug": "htx-tra-shan-tuyet-ban-moc",
     "businessType": "Hợp tác xã (HTX)",
     "industry": "Trà, Cà phê & Đồ uống",
@@ -15,7 +15,7 @@
   },
   {
     "id": "ent-2",
-    "name": "Xưởng Gốm & Thủ công Mỹ nghệ Làng Việt (Dữ liệu mẫu)",
+    "name": "Xưởng Gốm & Thủ công Mỹ nghệ Làng Việt ",
     "slug": "xuong-gom-thu-cong-my-nghe-lang-viet",
     "businessType": "Cơ sở sản xuất",
     "industry": "Thủ công mỹ nghệ & Làng nghề",
@@ -29,7 +29,7 @@
   },
   {
     "id": "ent-3",
-    "name": "Công ty Nông sản Cao Nguyên Xanh (Dữ liệu mẫu)",
+    "name": "Công ty Nông sản Cao Nguyên Xanh ",
     "slug": "cong-ty-nong-san-cao-nguyen-xanh",
     "businessType": "Doanh nghiệp",
     "industry": "Nông sản & Thực phẩm chế biến",
